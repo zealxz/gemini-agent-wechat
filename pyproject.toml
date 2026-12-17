@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gemini-agent-wechat"
+version = "0.1.0"
+description = "Connect Google Gemini Personal Agent to WeChat via Tencent's official iLink Bot API — zero servers, zero API keys, zero pip install."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.8"
+authors = [
+    { name = "Yiming (@zealxz)", email = "x592029162@gmail.com" },
+]
+keywords = ["gemini", "gemini-agent", "wechat", "ilink", "clawbot", "personal-agent"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+dependencies = []
+
+[project.optional-dependencies]
+media = ["cryptography>=38.0.0"]
+
+[project.scripts]
+gemini-wx = "gemini_agent_wechat.cli:entrypoint"
+
+[project.urls]
+Homepage = "https://github.com/zealxz/gemini-agent-wechat"
+Repository = "https://github.com/zealxz/gemini-agent-wechat"
+Author = "https://zealxz.github.io/"
+
+[tool.setuptools.packages.find]
+where = ["src"]
